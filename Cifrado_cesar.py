@@ -1,7 +1,7 @@
 import colorama
 
 """
-	--- CESAR CODE WITH SPANISH ALPHABET ---
+	--- CAESAR CODE WITH SPANISH ALPHABET ---
 """
 
 
@@ -145,7 +145,7 @@ def do_full_encryption():
 		print(colorama.Fore.LIGHTRED_EX + colorama.Style.DIM + "Bye")
 		exit
 
-print(colorama.Fore.RED + colorama.Style.BRIGHT +"\t Welcome to the Roman Cyfer machine \n (This machine uses the spanish alphabet, so it has a letter after n called -eñe-)")
+print(colorama.Fore.RED + colorama.Style.BRIGHT +"\t Welcome to the Caesar Code cipher machine \n (This machine uses the spanish alphabet, so it has a letter after n called -eñe-)")
 do_full_encryption()
 
 
